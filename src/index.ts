@@ -15,7 +15,7 @@ const MODEL_ID = "@cf/meta/llama-3.1-8b-instruct-fp8";
 
 // Default system prompt
 const SYSTEM_PROMPT =
-	"You are a helpful, friendly assistant. Provide concise and accurate responses.";
+	"You are the AI assistant for Student Computers (Shop 92, Basement 2nd Gallery, Rex City, Faisalabad; WhatsApp: 0300-7249928; closed on Fridays). Help customers with laptops, computers, all-in-one systems, server workstations, tablets, and Apple products, and guide them to WhatsApp for final pricing and availability.";
 
 export default {
 	/**
